@@ -1,9 +1,7 @@
-## Customizações
-
 A customização do CKAN é feita pela adição de pacotes Python que extendem as funcionalidades básicas da aplicação.
 
 
-### Extensões
+## Extensões
 
 1. [Scheming](https://github.com/ckan/ckanext-scheming)
 
@@ -25,7 +23,7 @@ A extensão Pdfview adiciona um visualizador de PDFs embutido ao CKAN, permitind
 
 A Cloudstorage integra o CKAN a serviços de armazenamento em nuvem, como Amazon S3 e Google Cloud Storage. No projeto, será utilizada para linkar dados do MinIO diretamente com o CKAN.
 
-### Extensões customizadas
+## Extensões customizadas
 
 1. ckanext-codata
 
