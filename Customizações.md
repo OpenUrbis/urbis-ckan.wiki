@@ -9,7 +9,7 @@ Permite configurar esquemas de metadados personalizados para datasets, recursos 
 
 2. [Spatial](https://github.com/ckan/ckanext-spatial)
 
-Adiciona funcionalidades geoespaciais ao CKAN, incluindo suporte a metadados no formato ISO 19139 e integração com serviços como GeoServer e CSW. No projeto, ela possibilita a criação de metadados 'geoespaciais' a nível de recursos - ex. dado em geojson - além de permitir a busca
+Adiciona funcionalidades geoespaciais ao CKAN, incluindo suporte a metadados no formato ISO 19139 e integração com serviços como GeoServer e CSW. No projeto, ela possibilita a criação de metadados e validadores 'geoespaciais' a nível de recursos - ex. dado em geojson - além de permitir a indexação no backend para filtros geoespaciais no front-end e na API no CKAN.
 
 3. [Geoview](https://github.com/ckan/ckanext-geoview)
 
