@@ -25,7 +25,7 @@ As extensões Scheming e Spatial permitem a customização de metadados a nível
 > Com Spatial, podemos criar metadados de 'Projeção Cartográfica' e 'Bounding Box' a nível dos recursos, que podem, respectivamente, especificar valores como sistema de projeção (Ex. SIRGAS 2000) e a área geográfica abrangida pelo recurso.
 
 -  Validação dos metadados preenchidos
-No momento de criação de metadados de recursos e datasets, alguns campos terão validação de valores aceitos para assegura a consistência no preenchimento e a catalogação em acordo com as definições estipuladas.
+No momento de criação de metadados de recursos e datasets, alguns campos terão validação de valores aceitos para assegurar a consistência no preenchimento e a catalogação em acordo com as definições estipuladas.
 
 
 ### Implementação em Detalhe
