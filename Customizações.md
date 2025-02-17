@@ -3,6 +3,8 @@ A customização do CKAN é feita pela adição de pacotes Python que extendem a
 
 ## Extensões
 
+### Extensões Implementadas
+
 1. [Scheming](https://github.com/ckan/ckanext-scheming)
 
 Permite configurar esquemas de metadados personalizados para datasets, recursos e organizações no CKAN. No contexto do projeto, ela viabiliza a criação de um modelo de metadados customizado além dos metadados de grupos e tags disponíveis na versão nativa.
@@ -19,9 +21,14 @@ Viabiliza a visualização de recursos geoespaciais diretamente na interface do 
 
 A extensão Pdfview adiciona um visualizador de PDFs embutido ao CKAN, permitindo a visualização de documentos diretamente na interface web. No projeto, ela é útil para apresentar manuais e outros documentos metodológicos em formato PDF associados aos datasets, eliminando a necessidade de download para consulta. 
 
-5. [Cloudstorage](https://github.com/TkTech/ckanext-cloudstorage)
+### Extensões mapeadas
 
+1. [Cloudstorage](https://github.com/TkTech/ckanext-cloudstorage)
 A Cloudstorage integra o CKAN a serviços de armazenamento em nuvem, como Amazon S3 e Google Cloud Storage. No projeto, será utilizada para linkar dados do MinIO diretamente com o CKAN.
+
+2. [Extractor](https://github.com/stadt-karlsruhe/ckanext-extractor) 
+Indexa descrições (conteúdo) dos datasets e recursos no Solr permitindo a busca para além dos metadados.
+
 
 ## Extensões customizadas
 
