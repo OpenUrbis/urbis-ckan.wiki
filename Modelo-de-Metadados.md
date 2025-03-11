@@ -31,3 +31,9 @@ No momento de criação de metadados de recursos e datasets, alguns campos terã
 ### Implementação em Detalhe
 TODO: Descrever uso do ckanext-codata + scheming para sistema de validação
 TODO: Descrever processos de registro dos metadados
+
+O modelo de metadados customizados é feito usando a extensão [ckan-scheming](https://github.com/ckan/ckanext-scheming) que fornece um método que definir os schemas de datasets/recursos/groups usando YAML ou JSON.
+
+O arquivo `ckan/ckan_dataset_schema.yaml` define os campos para datasets e recursos. Cada campo tem um `field_name`, `label` e outros campos como validadores.
+
+O `field_name` é o nome do campo que será adicionado por exemplo na API do CKAN. Ao adicionar um campo é importante atualizar o módulo CKAN API no repositório `siiau`
